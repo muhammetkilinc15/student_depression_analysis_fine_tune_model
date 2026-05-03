@@ -1,0 +1,25 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Eğitilmiş model dosyaları (Colab'dan indirilerek eklenir)
+depression_model/
+sentiment_model/
+topic_model/
+
+# Veri seti
+Normalizasyon.csv
+*.csv
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Log
+logs_*/

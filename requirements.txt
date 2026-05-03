@@ -1,0 +1,12 @@
+torch>=2.0.0              # Model inference (tensor işlemleri, GPU desteği)
+transformers>=4.40.0      # BERTurk modeli ve tokenizer
+datasets>=2.18.0          # Colab'da eğitim dataseti yükleme
+scikit-learn>=1.4.0       # Train/val split (Colab eğitiminde)
+gradio>=4.0.0             # Frontend arayüzü
+pandas>=2.0.0             # CSV okuma ve veri işleme (Colab)
+numpy>=1.24.0             # Sayısal işlemler
+accelerate>=0.27.0        # Colab'da GPU hızlandırmalı eğitim
+evaluate>=0.4.0           # Eğitimde accuracy/f1 metrik hesaplama
+fastapi>=0.111.0          # REST API backend
+uvicorn[standard]>=0.29.0 # FastAPI'yi çalıştıran ASGI sunucu
+requests>=2.31.0          # Gradio'dan backend'e HTTP istek
